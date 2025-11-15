@@ -1,0 +1,26 @@
+# Ignore configuration files that may contain sensitive information.
+sites/*/settings*.php
+sites/*/services*.yml
+
+# Ignore paths that contain user-generated content.
+sites/*/files
+sites/*/private
+
+# Ignore the vendor directory, as it should be managed by Composer and not Git.
+/vendor
+
+# Ignore the "web" directory if your project is set up with an outer project root
+# and a "web" docroot (e.g., using drupal/recommended-project).
+# If your project root *is* the docroot, you can remove this line.
+/web
+
+# Ignore common build and development tools artifacts.
+# DDEV artifacts
+.ddev
+# IDE files (e.g., PhpStorm, VS Code)
+.idea/
+.vscode/
+# other common files
+.DS_Store
+npm-debug.log
+yarn-error.log
